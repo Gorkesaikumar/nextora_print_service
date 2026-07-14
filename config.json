@@ -1,0 +1,21 @@
+{
+  "app": {
+    "service_name": "Nextora Print Service",
+    "service_port": 8989,
+    "host": "127.0.0.1",
+    "localhost_only": true,
+    "start_with_windows": false
+  },
+  "logging": {
+    "level": "INFO",
+    "log_dir": "logs",
+    "max_bytes": 10485760,
+    "backup_count": 5
+  },
+  "printer": {
+    "default_printer": null,
+    "auto_detect_usb": true,
+    "default_paper_width_mm": 80,
+    "hardware_poll_interval_sec": 30
+  }
+}

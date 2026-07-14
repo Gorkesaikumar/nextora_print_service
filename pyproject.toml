@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nextora-print-service"
+version = "1.0.0"
+description = "Universal ESC/POS and RAW Print Middleware for Windows"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Nextora Team", email = "engineering@nextora.io" }
+]
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.7.0",
+    "pywin32>=306; sys_platform == 'win32'",
+    "python-escpos>=3.1",
+    "Pillow>=10.3.0",
+    "qrcode>=7.4.2",
+    "python-barcode>=0.15.1",
+    "pystray>=0.19.5",
+    "sqlalchemy>=2.0.30",
+    "jinja2>=3.1.4",
+    "psutil>=5.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pytest-asyncio>=0.23.6",
+    "httpx>=0.27.0",
+    "pyinstaller>=6.8.0",
+]
+
+[project.scripts]
+nextora-print-service = "main:main"
+nextora-print-manager = "installer._manager_launcher:main"
+nextora-service-install = "installer.post_install:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "printing/tests"]
+env = [
+    "NEXTORA_SKIP_MONITORING=1",
+    "DJANGO_SETTINGS_MODULE=nextora.settings",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

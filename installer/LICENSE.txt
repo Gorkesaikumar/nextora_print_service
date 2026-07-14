@@ -1,0 +1,65 @@
+NEXTORA PRINT SERVICE — END USER LICENSE AGREEMENT
+====================================================
+
+Version 1.0.0 | Nextora Technologies
+
+IMPORTANT — READ CAREFULLY
+
+This End User License Agreement ("Agreement") is a legal agreement between
+you (either an individual or a single entity) and Nextora Technologies for
+the software product identified above, which includes the computer software
+and associated documentation ("Software").
+
+BY INSTALLING, COPYING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE
+BOUND BY THE TERMS OF THIS AGREEMENT.  IF YOU DO NOT AGREE TO THE TERMS,
+DO NOT INSTALL OR USE THE SOFTWARE.
+
+----
+
+1. GRANT OF LICENSE
+Nextora Technologies grants you a non-exclusive, non-transferable license
+to install and use the Software on computers operated by you or your
+organisation for internal business purposes.
+
+2. RESTRICTIONS
+You may not:
+(a) Sell, redistribute, or sublicense the Software without prior written
+    consent from Nextora Technologies.
+(b) Reverse engineer, decompile, or disassemble the Software.
+(c) Remove any proprietary notices or labels on the Software.
+
+3. INTELLECTUAL PROPERTY
+The Software is protected by copyright laws and international copyright
+treaties.  Nextora Technologies retains all intellectual property rights
+in the Software.
+
+4. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+NEXTORA TECHNOLOGIES DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY AND FITNESS
+FOR A PARTICULAR PURPOSE.
+
+5. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NEXTORA TECHNOLOGIES
+SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL
+DAMAGES ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE USE OF THE
+SOFTWARE.
+
+6. TERMINATION
+This license is effective until terminated.  Your rights under this license
+will terminate automatically without notice from Nextora Technologies if you
+fail to comply with any terms of this Agreement.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of the jurisdiction in which
+Nextora Technologies is incorporated, without regard to its conflict of law
+provisions.
+
+----
+
+By clicking "I Agree" in the installer you acknowledge that you have read this
+Agreement, understand it, and agree to be bound by its terms and conditions.
+
+Nextora Technologies
+support@nextora.app
+https://nextora.app
